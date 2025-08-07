@@ -31,6 +31,21 @@ class MarkovMachine {
 
   /** return random text from chains */
   makeText(numWords = 100) {
-    // TODO
+    if (!this.words.length) return "";
+
+    let keys = Array.from(this.chains.keys());
+    let key = keys[Math.floor(Math.random() * keys.length)];
+    let output = [];
+
+    while (output.length < numWords && key !== null) {
+      output.push(key);
+      let nextWords = this.chains.get(key);
+      key = nextWords[Math.floor(Math.random() * nextWords.length)];
+    }
+
+    return output.join(" ");
   }
 }
+
+// If you're testing in Node REPL or another file
+module.exports = { MarkovMachine };
