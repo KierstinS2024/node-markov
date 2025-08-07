@@ -1,0 +1,21 @@
+{
+  "name": "q",
+  "version": "1.0.0",
+  "description": "[Download exercise](https://curric.springboard.com/software-engineering-career-track/default/exercises/node-markov.zip)",
+  "homepage": "https://github.com/KierstinS2024/node-markov#readme",
+  "bugs": {
+    "url": "https://github.com/KierstinS2024/node-markov/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/KierstinS2024/node-markov.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "makeText.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": []
+}
